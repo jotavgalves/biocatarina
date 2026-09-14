@@ -115,5 +115,22 @@ window.BIO_CONFIG = {
       { label: "Botox" },
       { label: "Endolaser" }
     ]
+  },
+
+  marketing: {
+    mode: "direct",
+    meta: {
+      enabled: false,
+      pixelId: ""
+    },
+    ga4: {
+      enabled: false,
+      measurementId: ""
+    },
+    gtm: {
+      enabled: false,
+      containerId: ""
+    },
+    clickTracking: true
   }
 };
