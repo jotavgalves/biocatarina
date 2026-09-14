@@ -49,6 +49,7 @@
         <a href="#links">Links</a>
         <a href="#bio">Apresentação</a>
         <a href="#servicos">Procedimentos</a>
+        <a href="#marketing">Pixel & Ads</a>
       </aside>
 
       <main class="editor">
@@ -132,6 +133,70 @@
           </div>
           <div class="services-editor" id="servicesEditor"></div>
           <button class="button small" type="button" id="addService">+ Adicionar procedimento</button>
+        </section>
+
+        <section class="panel" id="marketing">
+          <div class="panel-heading">
+            <div><p class="eyebrow">MARKETING, PIXEL E ADS</p><h2>Rastreamento</h2></div>
+          </div>
+          <p class="muted">Configure o rastreamento da bio sem editar código. O painel administrativo nunca dispara Pixel ou Analytics.</p>
+
+          <div class="form-grid two" style="margin-top:18px">
+            <label class="field span-2">
+              <span>Modo de instalação</span>
+              <select data-path="marketing.mode">
+                <option value="">Direto — Meta Pixel + GA4</option>
+                <option value="direct">Direto — Meta Pixel + GA4</option>
+                <option value="gtm">Google Tag Manager</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Meta Pixel</span>
+              <select data-path="marketing.meta.enabled">
+                <option value="">Desativado</option>
+                <option value="false">Desativado</option>
+                <option value="true">Ativado</option>
+              </select>
+            </label>
+            <label class="field"><span>ID do Meta Pixel</span><input data-path="marketing.meta.pixelId" inputmode="numeric" placeholder="123456789012345" /></label>
+
+            <label class="field">
+              <span>Google Analytics 4</span>
+              <select data-path="marketing.ga4.enabled">
+                <option value="">Desativado</option>
+                <option value="false">Desativado</option>
+                <option value="true">Ativado</option>
+              </select>
+            </label>
+            <label class="field"><span>Measurement ID do GA4</span><input data-path="marketing.ga4.measurementId" placeholder="G-XXXXXXXXXX" /></label>
+
+            <label class="field">
+              <span>Google Tag Manager</span>
+              <select data-path="marketing.gtm.enabled">
+                <option value="">Desativado</option>
+                <option value="false">Desativado</option>
+                <option value="true">Ativado</option>
+              </select>
+            </label>
+            <label class="field"><span>Container ID do GTM</span><input data-path="marketing.gtm.containerId" placeholder="GTM-XXXXXXX" /></label>
+
+            <label class="field span-2">
+              <span>Eventos de clique</span>
+              <select data-path="marketing.clickTracking">
+                <option value="">Ativado — recomendado</option>
+                <option value="true">Ativado</option>
+                <option value="off">Desativado</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="source-pill" style="display:block;margin-top:18px;line-height:1.55">
+            <strong>Eventos enviados:</strong> PageView, BioFeaturedClick, BioLinkClick e Contact/whatsapp_click quando o destino for WhatsApp. UTMs, fbclid e gclid são preservados nos parâmetros dos eventos durante a sessão.
+          </div>
+          <div class="source-pill" style="display:block;margin-top:10px;line-height:1.55">
+            <strong>Evite duplicidade:</strong> no modo Direto use Meta Pixel e/ou GA4. No modo GTM, o site carrega somente o container GTM e envia os eventos para <code>dataLayer</code>.
+          </div>
         </section>
 
         <section class="danger-panel">
