@@ -1,0 +1,32 @@
+/* Cores e letras do site da Catarina, para a bio e para o painel. */
+@font-face { font-family: Ortica; font-weight: 300; src: url("/assets/fontes/ortica-light.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: Ortica; font-weight: 400; src: url("/assets/fontes/ortica-regular.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Albert Sans"; font-weight: 100 900; src: url("/assets/fontes/albert-sans.woff2") format("woff2"); font-display: swap; }
+
+:root {
+  --wine: #561925;
+  --wine-hover: #74283a;
+  --wine-deep: #30060d;
+  --skin: #efd3c4;
+  --nude: #fbe9dd;
+  --paper: #fffdfb;
+  --ink: #3b1119;
+  --text: #6a4540;
+  --line: #dcc3bb;
+  --serif: Ortica, georgia, serif;
+  --sans: "Albert Sans", system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: var(--sans); line-height: 1.45; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+h1, h2 { font-family: var(--serif); font-weight: 300; }
+[hidden] { display: none; }
+:focus-visible { outline: 2px solid currentcolor; outline-offset: 4px; }
